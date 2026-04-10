@@ -1,5 +1,7 @@
 import pytest
+import os, sys
 from el_price_calculator import current_grid_fee, get_valid_number, NETZENTGELT
+x =1; y = 2
 
 #testing functions, have fixed expected return value and hardcoded arguments
 
