@@ -2,7 +2,7 @@ NETZENTGELT = {"Kärnten": 9.67}
 
 #calculates current grid fee and applies SNAP discount if necessary
 def current_grid_fee(month, hour):
-    base_fee = NETZENTGELT["Kärnten"]
+    base_fee=NETZENTGELT["Kärnten"]
     snap_active = 4 <= month <= 9 and 10 <= hour < 16
     return base_fee * 0.8 if snap_active else base_fee
 

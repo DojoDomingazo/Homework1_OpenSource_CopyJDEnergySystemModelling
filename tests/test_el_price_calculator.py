@@ -4,7 +4,7 @@ from el_price_calculator import current_grid_fee, get_valid_number, NETZENTGELT
 #testing functions, have fixed expected return value and hardcoded arguments
 
 def test_standard_fee_outside_snap_month():
-    assert current_grid_fee(1, 12) == pytest.approx(NETZENTGELT["Kärnten"])
+    assert current_grid_fee(1, 999.99) == pytest.approx(NETZENTGELT["Kärnten"])
 
 def test_standard_fee_before_snap_hours():
     assert current_grid_fee(5, 9) == pytest.approx(NETZENTGELT["Kärnten"])
